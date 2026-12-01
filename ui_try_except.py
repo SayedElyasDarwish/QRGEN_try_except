@@ -1,9 +1,9 @@
 import sys
 
 try:
-    import QRGEN
+    import QRGEN_try_except as QRGEN
 except ImportError as error:
-    print("Error: Could not import QRGEN:", error)
+    print("Error: Could not import QRGEN_try_except:", error)
     sys.exit(1)
 
 
@@ -47,3 +47,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
